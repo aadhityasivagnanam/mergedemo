@@ -1,2 +1,2 @@
-name : Aadhitya
+name : Aadhitya S
 Dept : CSE
