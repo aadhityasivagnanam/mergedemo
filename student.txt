@@ -1,2 +1,2 @@
-name : Aadhitya S
+name : Aadhitya Sivagnanam
 Dept : CSE
